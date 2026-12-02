@@ -17,7 +17,7 @@ promise1.then((arr) => {
 	let result = document.getElementById("output");
 	
 	setTimeout(() => {
-		result.innerHTML = `[${arrEve.join(," ")}]`;
+		result.innerHTML = `[${arrEve.join(", ")}]`;
 	}, 1000);
 
 	//doubling arr values
@@ -27,7 +27,7 @@ promise1.then((arr) => {
 
 	setTimeout(() => {
 		result.innerHTML = `[${arrMul.join(", ")}]`;
-	}, 2000);
+	}, 3000);
 	
 });
 
