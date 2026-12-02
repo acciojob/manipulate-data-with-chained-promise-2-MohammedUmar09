@@ -21,8 +21,8 @@ promise1.then((arr) => {
 	}, 1000);
 
 	//doubling arr values
-	let arrMul = arrEve.map((element, i) => {
-		arrEve[i] = element*2;
+	let arrMul = arrEve.map((element) => {
+		return element*2;
 	});
 
 	setTimeout(() => {
