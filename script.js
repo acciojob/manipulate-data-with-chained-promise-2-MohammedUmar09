@@ -27,7 +27,7 @@ promise1.then((arr) => {
 
 	setTimeout(() => {
 		result.innerHTML = `[${arrMul.join(", ")}]`;
-	}, 3000);
+	}, 2000);
 	
 });
 
